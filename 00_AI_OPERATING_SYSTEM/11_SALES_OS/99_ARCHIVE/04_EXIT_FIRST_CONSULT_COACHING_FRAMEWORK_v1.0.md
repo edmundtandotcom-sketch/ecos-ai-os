@@ -1,6 +1,6 @@
 # The Exit-First Consult: Edmund's First Zoom Consult Framework
 Version: v1.0
-Status: CANDIDATE (needs Edmund and Cindior's approval before team use)
+Status: SUPERSEDED (2027-01-01) by `02_OBJECTIONS_AND_CLOSING/04_PROPERTY_1CALLCLOSE_SCRIPT_v2.0.md`. Never approved.
 Date: 2027-01-01
 Supersedes: Nothing. Proposed replacement for the talk track (Steps 0 to 6) in "1CallClose Flow: Property Strategy Session". That document's objection table, prospect types, Mandarin lines and after-call steps stay in use.
 Sources: Transcripts of four closed clients' first consults (Calls A to D, one held in two parts); 1CallClose training transcript (uploaded Aug 2026) and script tab 2.0 (Dec 2026); Edmund's Legacy Launch Master Script v1.0; private closed-client review (Dec 2026); objection field evidence v1.0.
